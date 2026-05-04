@@ -23,6 +23,7 @@ def main():
         pygame.display.flip()
         pause = clock.tick(60)
         dt = pause / 100
+        player.update(dt)
 
 
 if __name__ == "__main__":
